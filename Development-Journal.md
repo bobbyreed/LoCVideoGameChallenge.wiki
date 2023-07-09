@@ -14,4 +14,6 @@ I particularly like Yellowstone and the Golden Flyer on first glance, so I tried
 
 ### 7/9 - Getting acquainted with NueDeck and scoping the first campaign
 
-Deciding right now between Yellowstone and Golden flyer as the first one. I’m more excited about the potential of Golden Flyer and therefore keep thinking of it more, but think I want to save it for the sophomore effort. This will allow me to work out most of the kinks in the Yellowstone campaign. Yellowstone, it is. Never fret 
+Deciding right now between Yellowstone and Golden flyer as the first one. I’m more excited about the potential of Golden Flyer and therefore keep thinking of it more, but think I want to save it for the sophomore effort. This will allow me to work out most of the kinks in the Yellowstone campaign. Yellowstone, it is.
+
+Walked around NueDeck for a bit and built some scenes from the template. 
