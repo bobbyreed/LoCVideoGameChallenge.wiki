@@ -43,4 +43,10 @@ Obstacle Enemy (Encounter)
 * Park Ranger [whoever it was that gives permission to go to Yellowstone] (Warren Angus Ferris: Tourist)
 * Kids around a campfire (Spreading the word and legend of Yellowstone; historians Lee Whittlesey and Paul Schullery)
 
-I'm going to move forward with only the Yellowstone one right now.
+#### Figured it out!
+I will be able to use the "Rarity" property in the card editor to build layers for the different campaigns. Tested it and it works.
+
+#### Next steps
+* Figure out how to determine what rarity of cards are selected in the rewards
+* figure out how to determine the starter hand (hopefully this can be set by encounter)
+* Start developing needed asset list(maybe use project function? issues?)
