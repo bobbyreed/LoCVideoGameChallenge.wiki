@@ -17,3 +17,30 @@ I particularly like Yellowstone and the Golden Flyer on first glance, so I tried
 Deciding right now between Yellowstone and Golden flyer as the first one. I’m more excited about the potential of Golden Flyer and therefore keep thinking of it more, but think I want to save it for the sophomore effort. This will allow me to work out most of the kinks in the Yellowstone campaign. Yellowstone, it is.
 
 Walked around NueDeck for a bit and built some scenes from the template. 
+
+### 7/15 - Regular work will finally begin. 
+
+Got stuff worked out with childcare to ensure I'll be able to work on this for a couple of hours each weekend. I hope to include an update here as part of that. Anyways, I'm starting out by diving into NueDeck further and figuring out all the scene connections I need to make for the Yellowstone and Golden Flyer Scenes. So far I've had to:
+* Update SceneChanger Class to add data for new scenes
+* Update SceneData Class to include scene numbers for new scenes **This will have to match the scene index. Check this if scenes aren't loading as expected**
+
+Held my breath when I hit the play button. I am so impressed with the creator of NueDeck. It's written so cleanly that my hacky self can even make stuff work with it. 
+
+Next, I started looking for how I would replicate the template work I did with the maps with the combat scenes. It was really the exact same process of updating SceneChanger to add in new functions for the new scenes and making sure their scene index lined up with the ints in SceneData. 
+
+The next part is intimidating me. I'm gonna have to replicate the combat, card, and deck building feature. I need to have separate instances that function independently depending on which campaign is being run. After a bit of looking into, I don't think that approach will work without completing rebuilding the system. Instead, I'm thinking that all the campaigns will need to have a common card list. What "actions" would be common between the pioneers that founded yellowstone and the ferocious americans that travelled the US advocating for women's rights?
+* Traveling
+* Advocating/Persuading
+* Listening/Perceiving
+* Read
+* Eat
+
+...This list doesn't feel promising. I mean I could see putting it in, but I can't see it being a fun game. What hurdles would be in the way? Let's do this one by one then look for common:
+#### Yellowstone Campaign Obstacle/Enemies
+Obstacle Enemy (Encounter)
+* Angry Trappers (Jim Bridger)
+* Wolves (Colter)
+* Park Ranger [whoever it was that gives permission to go to Yellowstone] (Warren Angus Ferris: Tourist)
+* Kids around a campfire (Spreading the word and legend of Yellowstone; historians Lee Whittlesey and Paul Schullery)
+
+I'm going to move forward with only the Yellowstone one right now.
