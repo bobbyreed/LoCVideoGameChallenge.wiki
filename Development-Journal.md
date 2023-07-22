@@ -50,3 +50,13 @@ I will be able to use the "Rarity" property in the card editor to build layers f
 * Figure out how to determine what rarity of cards are selected in the rewards
 * figure out how to determine the starter hand (hopefully this can be set by encounter)
 * Start developing needed asset list(maybe use project function? issues?)
+
+## Laying the groundwork
+### 7/22/23 - Something proof-like is in the pudding...
+
+Starting off by diving into the [issues](https://github.com/bobbyreed/LoCVideoGameChallenge/issues/1) left from last time. They are preventing the creation of additional cards.
+
+#### Going with functional; or I'm not letting perfection paralyze me
+
+I did not figure out how to get rid of the errors or really the root. One set of the errors come from Unity and I can't trace the cause. The other is -- I think -- coming from duplicating the script structures in my 7/15 session. What I did figure out, however, is a workaround (queue fanfare). From here `Assets/Plug-Ins/NueGames/NueDeck/Data/Cards/' I can duplicate the prefabs to make shells. I edit each prefeb directly or pull them up -- once cloned -- in the card editor.
+
